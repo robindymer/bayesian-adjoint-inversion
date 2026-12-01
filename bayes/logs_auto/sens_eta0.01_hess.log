@@ -1,0 +1,78 @@
+Saved 120 directions to /home/robindymer/Kod/adjoint-inversion/bayes/results/highres_map_m201_mp201_eta0.01_dirs.mat
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 2.001e-02 (eta = 0.01), dt_d = 0.01, N = 52800
+  M_noise = 1.0029e-01 (sigma0^2 dt_d N/2 = 1.0566e-01), M(a_true nodes) = 2.4992e-01, inflation = 2.000
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 2.001e-02 (eta = 0.01), dt_d = 0.01, N = 52800
+  M_noise = 1.0029e-01 (sigma0^2 dt_d N/2 = 1.0566e-01), M(a_true nodes) = 2.4992e-01, inflation = 2.000
+{Error using load
+Unable to find file or directory '_dirs.mat'.
+
+Error in hessian_columns (line 25)
+    E = getfield(load(dirFile, 'D'), 'D'); %#ok<GFLD>
+                 ^^^^^^^^^^^^^^^^^^
+} 
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 2.001e-02 (eta = 0.01), dt_d = 0.01, N = 52800
+  M_noise = 1.0029e-01 (sigma0^2 dt_d N/2 = 1.0566e-01), M(a_true nodes) = 2.4992e-01, inflation = 2.000
+30 Hessian-vector products in 5459 s
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+tcache_thread_shutdown(): unaligned tcache chunk detected
+
+MATLAB is exiting because of fatal error
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 2.001e-02 (eta = 0.01), dt_d = 0.01, N = 52800
+  M_noise = 1.0029e-01 (sigma0^2 dt_d N/2 = 1.0566e-01), M(a_true nodes) = 2.4992e-01, inflation = 2.000
+30 Hessian-vector products in 5502 s
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 2.001e-02 (eta = 0.01), dt_d = 0.01, N = 52800
+  M_noise = 1.0029e-01 (sigma0^2 dt_d N/2 = 1.0566e-01), M(a_true nodes) = 2.4992e-01, inflation = 2.000
+30 Hessian-vector products in 5432 s
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 2.001e-02 (eta = 0.01), dt_d = 0.01, N = 52800
+  M_noise = 1.0029e-01 (sigma0^2 dt_d N/2 = 1.0566e-01), M(a_true nodes) = 2.4992e-01, inflation = 2.000
+30 Hessian-vector products in 5418 s
+Low rank r = 120: lambda max 5.21e+09, 73 above 1, smallest kept 5.89e-02 (should be << 1); min eig(H) = 1.584e+04
+Saved H to /home/robindymer/Kod/adjoint-inversion/bayes/results/highres_map_m201_mp201_eta0.01.mat

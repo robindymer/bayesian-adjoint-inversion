@@ -1,0 +1,41 @@
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+Noisy inverse-crime data: m = 36, sigma = 3.253e-02 (eta = 0.02), dt_d = 3.000e-03, N = 176088
+m = 36, rep 1: 5.9 s  1.8 s  1.7 s  2.0 s  
+m = 36, rep 2: 5.8 s  1.5 s  1.5 s  1.7 s  
+m = 36, rep 3: 6.0 s  1.5 s  1.5 s  1.8 s  
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 151, m_p = 26, sigma0 = 4.001e-02 (eta = 0.02), dt_d = 0.01, N = 52800
+  M_noise = 3.9367e-01 (sigma0^2 dt_d N/2 = 4.2264e-01), M(a_true nodes) = 1.1492e+01, inflation = 1.000
+m = 151, rep 1: 37.3 s  25.5 s  25.1 s  27.3 s  
+m = 151, rep 2: 37.7 s  25.5 s  25.0 s  26.6 s  
+m = 151, rep 3: 37.3 s  25.5 s  25.1 s  27.0 s  
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 4.001e-02 (eta = 0.02), dt_d = 0.01, N = 52800
+  M_noise = 3.9367e-01 (sigma0^2 dt_d N/2 = 4.2264e-01), M(a_true nodes) = 5.4497e-01, inflation = 1.000
+m = 201, rep 1: 56.8 s  43.1 s  43.4 s  44.2 s  
+m = 201, rep 2: 56.7 s  43.4 s  43.2 s  44.3 s  
+m = 201, rep 3: 57.2 s  43.0 s  43.4 s  44.5 s  
+
+Median wall-clock time per solve [s]
+     m             forward             adjoint   2nd-order forward   2nd-order adjoint
+    36                 5.9                 1.5                 1.5                 1.8
+   151                37.3                25.5                25.1                27.0
+   201                56.8                43.1                43.4                44.3

@@ -1,0 +1,7 @@
+# Generated data and outputs (regenerate with the scripts, see README)
+adjoint_rate_state_inversion/mat/
+adjoint_rate_state_inversion/assets/
+bayes/results/logs/
+logs/
+__pycache__/
+*.asv

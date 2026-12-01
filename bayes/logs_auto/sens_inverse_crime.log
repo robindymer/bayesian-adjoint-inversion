@@ -1,0 +1,54 @@
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+Noisy inverse-crime data: m = 36, sigma = 3.253e-02 (eta = 0.02), dt_d = 3.000e-03, N = 176088
+gamma x 0.5, eta = 0.02: coverage VW 100 %, VS 100 %, median dev 0.84 std, median std VW 2.11e-05, rel. err 1.59 %
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+Noisy inverse-crime data: m = 36, sigma = 3.253e-02 (eta = 0.02), dt_d = 3.000e-03, N = 176088
+gamma x 1, eta = 0.02: coverage VW 100 %, VS 100 %, median dev 0.70 std, median std VW 2.12e-05, rel. err 3.90 %
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+Noisy inverse-crime data: m = 36, sigma = 3.253e-02 (eta = 0.02), dt_d = 3.000e-03, N = 176088
+gamma x 2, eta = 0.02: coverage VW 100 %, VS 100 %, median dev 0.81 std, median std VW 2.12e-05, rel. err 6.98 %
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+Noisy inverse-crime data: m = 36, sigma = 1.627e-02 (eta = 0.01), dt_d = 3.000e-03, N = 176088
+gamma x 1, eta = 0.01: coverage VW 100 %, VS 100 %, median dev 0.77 std, median std VW 1.06e-05, rel. err 4.03 %
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+Noisy inverse-crime data: m = 36, sigma = 6.507e-02 (eta = 0.04), dt_d = 3.000e-03, N = 176088
+gamma x 1, eta = 0.04: coverage VW 100 %, VS 100 %, median dev 0.75 std, median std VW 4.22e-05, rel. err 3.68 %
+    gammaFactor    eta     coverageVW    coverageVS    medianDev    medianStdVW     relErr 
+    ___________    ____    __________    __________    _________    ___________    ________
+
+        0.5        0.02        1             1          0.83761     2.1058e-05     0.015902
+          1        0.02        1             1           0.6977     2.1168e-05     0.039024
+          2        0.02        1             1           0.8095     2.1197e-05     0.069817
+          1        0.01        1             1          0.77107     1.0593e-05     0.040333
+          1        0.04        1             1          0.74507     4.2162e-05     0.036794
+

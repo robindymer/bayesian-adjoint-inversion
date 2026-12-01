@@ -1,0 +1,52 @@
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 2.001e-02 (eta = 0.01), dt_d = 0.01, N = 52800
+  M_noise = 1.0029e-01 (sigma0^2 dt_d N/2 = 1.0566e-01), M(a_true nodes) = 2.4992e-01, inflation = 1.000
+Warm start from /home/robindymer/Kod/adjoint-inversion/bayes/results/highres_map_m201_mp201_eta0.02.mat
+f = 2.449827e+04  |g| =  8.505e+05  init
+  U = 2.449827e+04, |g| = 8.505e+05, M = 1.9545e-01, solves 2/1/0  init
+f = 2.442649e+04  |g| =  4.514e+03  CG  2 conv     rho   1.005 th 1.00 Delta 1.27e+00
+  U = 2.442649e+04, |g| = 4.514e+03, M = 1.9488e-01, solves 3/2/2  CG  2 conv     rho   1.005 th 1.00 Delta 1.27e+00
+f = 2.442605e+04  |g| =  6.472e+03  CG  1 boundary rho   1.000 th 1.00 Delta 5.08e+00
+  U = 2.442605e+04, |g| = 6.472e+03, M = 1.9487e-01, solves 4/3/3  CG  1 boundary rho   1.000 th 1.00 Delta 5.08e+00
+f = 2.442582e+04  |g| =  8.752e+02  CG  3 boundary rho   1.000 th 1.00 Delta 2.03e+01
+  U = 2.442582e+04, |g| = 8.752e+02, M = 1.9487e-01, solves 5/4/6  CG  3 boundary rho   1.000 th 1.00 Delta 2.03e+01
+f = 2.442507e+04  |g| =  7.449e+03  CG  3 boundary rho   1.001 th 1.00 Delta 8.13e+01
+  U = 2.442507e+04, |g| = 7.449e+03, M = 1.9487e-01, solves 6/5/9  CG  3 boundary rho   1.001 th 1.00 Delta 8.13e+01
+f = 2.441665e+04  |g| =  1.801e+04  CG  3 boundary rho   1.016 th 1.00 Delta 3.25e+02
+  U = 2.441665e+04, |g| = 1.801e+04, M = 1.9480e-01, solves 7/6/12  CG  3 boundary rho   1.016 th 1.00 Delta 3.25e+02
+f = 2.441232e+04  |g| =  3.556e+05  CG  5 boundary rho   0.242 th 1.00 Delta 8.13e+01
+  U = 2.441232e+04, |g| = 3.556e+05, M = 1.9476e-01, solves 8/7/17  CG  5 boundary rho   0.242 th 1.00 Delta 8.13e+01
+f = 2.434786e+04  |g| =  1.319e+05  CG 12 boundary rho   1.135 th 1.00 Delta 3.25e+02
+  U = 2.434786e+04, |g| = 1.319e+05, M = 1.9415e-01, solves 9/8/29  CG 12 boundary rho   1.135 th 1.00 Delta 3.25e+02
+f = 2.433143e+04  |g| =  1.568e+05  CG 10 conv     rho   1.111 th 1.00 Delta 3.25e+02
+  U = 2.433143e+04, |g| = 1.568e+05, M = 1.9395e-01, solves 10/9/39  CG 10 conv     rho   1.111 th 1.00 Delta 3.25e+02
+f = 2.432497e+04  |g| =  6.694e+04  CG  3 conv     rho   1.332 th 1.00 Delta 3.25e+02
+  U = 2.432497e+04, |g| = 6.694e+04, M = 1.9389e-01, solves 11/10/42  CG  3 conv     rho   1.332 th 1.00 Delta 3.25e+02
+rejected: CG 11 conv     rho  -0.995 th 1.00 Delta 4.63e+01, f_trial = 2.433210e+04
+f = 2.432242e+04  |g| =  2.377e+05  CG  8 boundary rho   0.522 th 1.00 Delta 4.63e+01
+  U = 2.432242e+04, |g| = 2.377e+05, M = 1.9387e-01, solves 13/12/53  CG  8 boundary rho   0.522 th 1.00 Delta 4.63e+01
+f = 2.430864e+04  |g| =  4.529e+04  CG 10 boundary rho   1.166 th 1.00 Delta 1.85e+02
+  U = 2.430864e+04, |g| = 4.529e+04, M = 1.9376e-01, solves 14/13/63  CG 10 boundary rho   1.166 th 1.00 Delta 1.85e+02
+rejected: CG 16 boundary rho  -6.311 th 1.00 Delta 4.63e+01, f_trial = 2.452964e+04
+rejected: CG 16 boundary rho  -5.487 th 1.00 Delta 1.16e+01, f_trial = 2.446554e+04
+rejected: CG  3 boundary rho  -0.079 th 1.00 Delta 2.90e+00, f_trial = 2.431028e+04
+f = 2.430067e+04  |g| =  1.061e+05  CG  1 boundary rho   0.967 th 1.00 Delta 1.16e+01
+  U = 2.430067e+04, |g| = 1.061e+05, M = 1.9367e-01, solves 18/17/79  CG  1 boundary rho   0.967 th 1.00 Delta 1.16e+01
+rejected: CG 10 boundary rho  -0.115 th 1.00 Delta 2.90e+00, f_trial = 2.430377e+04
+f = 2.429503e+04  |g| =  4.258e+05  CG  2 boundary rho   0.393 th 1.00 Delta 2.90e+00
+  U = 2.429503e+04, |g| = 4.258e+05, M = 1.9358e-01, solves 20/19/89  CG  2 boundary rho   0.393 th 1.00 Delta 2.90e+00
+f = 2.427861e+04  |g| =  1.853e+05  CG  3 boundary rho   1.105 th 1.00 Delta 1.16e+01
+  U = 2.427861e+04, |g| = 1.853e+05, M = 1.9343e-01, solves 21/20/92  CG  3 boundary rho   1.105 th 1.00 Delta 1.16e+01
+f = 2.426084e+04  |g| =  1.878e+05  CG 11 conv     rho   1.225 th 1.00 Delta 1.16e+01
+  U = 2.426084e+04, |g| = 1.878e+05, M = 1.9321e-01, solves 22/21/103  CG 11 conv     rho   1.225 th 1.00 Delta 1.16e+01
+f = 2.424903e+04  |g| =  1.293e+05  CG  4 conv     rho   1.352 th 1.00 Delta 1.16e+01
+  U = 2.424903e+04, |g| = 1.293e+05, M = 1.9309e-01, solves 23/22/107  CG  4 conv     rho   1.352 th 1.00 Delta 1.16e+01
+f = 2.424044e+04  |g| =  2.105e+05  CG  9 conv     rho   1.131 th 1.00 Delta 1.16e+01
+  U = 2.424044e+04, |g| = 2.105e+05, M = 1.9299e-01, solves 24/23/116  CG  9 conv     rho   1.131 th 1.00 Delta 1.16e+01
+Stopped at 18:00 (time cap); a_MAP from the last checkpoint. Saved (no Hessian)

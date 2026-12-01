@@ -1,0 +1,68 @@
+Saved 120 directions to /home/robindymer/Kod/adjoint-inversion/bayes/results/highres_map_m201_mp201_eta0.04_dirs.mat
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 8.002e-02 (eta = 0.04), dt_d = 0.01, N = 52800
+  M_noise = 1.5675e+00 (sigma0^2 dt_d N/2 = 1.6906e+00), M(a_true nodes) = 1.7221e+00, inflation = 1.060
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 8.002e-02 (eta = 0.04), dt_d = 0.01, N = 52800
+  M_noise = 1.5675e+00 (sigma0^2 dt_d N/2 = 1.6906e+00), M(a_true nodes) = 1.7221e+00, inflation = 1.060
+{Error using load
+Unable to find file or directory '_dirs.mat'.
+
+Error in hessian_columns (line 25)
+    E = getfield(load(dirFile, 'D'), 'D'); %#ok<GFLD>
+                 ^^^^^^^^^^^^^^^^^^
+} 
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 8.002e-02 (eta = 0.04), dt_d = 0.01, N = 52800
+  M_noise = 1.5675e+00 (sigma0^2 dt_d N/2 = 1.6906e+00), M(a_true nodes) = 1.7221e+00, inflation = 1.060
+30 Hessian-vector products in 5587 s
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 8.002e-02 (eta = 0.04), dt_d = 0.01, N = 52800
+  M_noise = 1.5675e+00 (sigma0^2 dt_d N/2 = 1.6906e+00), M(a_true nodes) = 1.7221e+00, inflation = 1.060
+30 Hessian-vector products in 5417 s
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 8.002e-02 (eta = 0.04), dt_d = 0.01, N = 52800
+  M_noise = 1.5675e+00 (sigma0^2 dt_d N/2 = 1.6906e+00), M(a_true nodes) = 1.7221e+00, inflation = 1.060
+30 Hessian-vector products in 5576 s
+PSD = 1.0086
+input alpha=0.01 calculated alpha=0.016787
+ratio=0.59568
+Number of receivers: 88
+Receiver spacing: 2
+Number of receivers: 88
+Receiver spacing: 2
+High-res noisy data: m = 201, m_p = 201, sigma0 = 8.002e-02 (eta = 0.04), dt_d = 0.01, N = 52800
+  M_noise = 1.5675e+00 (sigma0^2 dt_d N/2 = 1.6906e+00), M(a_true nodes) = 1.7221e+00, inflation = 1.060
+30 Hessian-vector products in 5440 s
+Low rank r = 120: lambda max 5.76e+08, 42 above 1, smallest kept 8.05e-03 (should be << 1); min eig(H) = 1.557e+04
+Saved H to /home/robindymer/Kod/adjoint-inversion/bayes/results/highres_map_m201_mp201_eta0.04.mat

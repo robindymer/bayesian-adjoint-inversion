@@ -1,0 +1,6 @@
+./resume_sensitivity.sh: line 13: 14676 Killed                  matlab -batch "maxNumCompThreads(3); addpath('$PWD'); mapFile='$mf'; dirFile='${base}_dirs.mat'; cols=$a:$b; hessian_columns" >> logs_auto/${name}_hess.log 2>&1
+error sens_eta0.01 cols 31-60
+done sens_g0.5 03:04
+done sens_eta0.04 03:04
+done sens_g2 03:07
+all done 03:27
