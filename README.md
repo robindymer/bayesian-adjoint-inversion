@@ -231,16 +231,16 @@ paths are relative to the repository root. All `diagnostic.py` outputs go to `ba
 | Fig. `spectrum_preconditioning` (a) | `bayes/python/spectrum.py` (no argument) | `bayes/results/figures/spectrum_preconditioning.png` |
 | Fig. `spectrum_preconditioning` (b) | `bayes/python/spectrum.py ../results/highres_map_m151_mp26_eta0.02.mat` | `bayes/results/figures/spectrum_preconditioning_highres_map_m151_mp26_eta0.02.png` |
 | Table `pde_runtimes` | `bayes/time_solves.m` (all three rows, m = 36, 151 and 201, from one run; median of three repetitions) | printed, and `bayes/results/solve_times.mat` |
-| Fig. `inverse_crime_map` | `bayes/run_deterministic_noisy.m` (lbfgs; newton-tr), then the iterates exported to `bayes/results/map_inverse_crime_{lbfgs,newton}.mat` (see the header of the script) and `bayes/python/plot_map_inverse_crime.py` | `bayes/results/figures/map_inverse_crime.png` |
+| L-BFGS vs. trust-region numbers in Sec. 4.1 (former Fig. `inverse_crime_map`, not in the final report) | `bayes/run_deterministic_noisy.m` (lbfgs; newton-tr), then the iterates exported to `bayes/results/map_inverse_crime_{lbfgs,newton}.mat` (see the header of the script) and `bayes/python/plot_map_inverse_crime.py` | `bayes/results/figures/map_inverse_crime.png` |
 | Table `mcmc` | `bayes/python/diagnostic.py` on the three m = 36 chain sets (Sec. 2) | printed (see note) |
 | Figs. `inverse_crime_posterior`, `inverse_crime_qoi`; std vs Laplace numbers in Sec. 4.1 | `diagnostic.py "../results/hpcn_m36_eta0.02_s1_laplace_seed*.mat"` | `{posterior_a,std_laplace,p_vw,vw_edges}_hpcn_m36_eta0.02_s1_laplace.png` |
-| Table `mcmc_highres` | `bayes/python/diagnostic.py` on the three m = 151 chain sets (Sec. 3) | printed (see note) |
+| Sampler costs in Sec. 4.2 text (former Table `mcmc_highres`, not in the final report) | `bayes/python/diagnostic.py` on the three m = 151 chain sets (Sec. 3) | printed (see note) |
 | Std, P(a<b) and transition numbers in Sec. 4.2 (the posterior is the left panel of `calibrated_bands`) | `diagnostic.py "../results/mala_highres_m151_mp26_eta0.02_seed*.mat" 100` | `{posterior_a,std_laplace,p_vw,vw_edges}_mala_highres_m151_mp26_eta0.02.png` |
 | Approximation-error ratios (Sec. 4.3 text) | `bayes/discretization_error.m` (Sec. 4) | printed, and `bayes/results/discretization_error_*.mat` (`res(:,2)`) |
 | Table `calibration` | `bayes/python/evaluate_posterior.py` (m151 and m201 calls, Secs. 3–4) | printed |
 | Fig. `calibrated_bands` | `bayes/python/plot_final_results.py` | `adjoint_rate_state_inversion/assets/bayes/final_bands_row.png` (renamed to `bands_m201.png`) |
 | Std, P(a<b) and transition numbers in Sec. 4.3 | `diagnostic.py "../results/mala_highres_m201_mp201_eta0.02_seed*.mat" 50` | `{std_laplace,p_vw,vw_edges}_mala_highres_m201_mp201_eta0.02.png` |
-| Fig. `traces` | `bayes/python/plot_traces.py` (run from `bayes/python`) | `bayes/results/figures/traces.png` |
+| Trace plots (former Fig. `traces`, not in the final report) | `bayes/python/plot_traces.py` (run from `bayes/python`) | `bayes/results/figures/traces.png` |
 | Verification numbers (Sec. 3.3) | `bayes/check_posterior.m`, `bayes/test_pcn_gaussian.m`, `bayes/test_mala_hmc_gaussian.m`, and `diagnostic.py` for H-pCN | printed |
 | Low-rank check at m_p = 126 (r = 80 against the full Hessian, std ratio in [0.99, 1.11], Sec. 4.3 text) | TODO: no script found. Presumably `lowrank_hessian.m` with `r=80` on the m126 MAP file, compared with the full Hessian from `combine_hessian.m` | – |
 | Table `sensitivity` (Sec. 4.3) | `bayes/run_highres_map.m` at m = m_p = 201 with gamma halved/doubled and eta = 0.01, 0.04 (logs in `bayes/logs_auto/sens_*.log`, results `bayes/results/highres_map_m201_mp201_eta*_g*.mat`), coverage as for Table `calibration`; inverse-crime comparison in the text: `bayes/sensitivity_inverse_crime.m` | printed, and `bayes/results/sensitivity_inverse_crime.mat` |
